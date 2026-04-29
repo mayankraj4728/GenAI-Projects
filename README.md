@@ -20,12 +20,12 @@ A working chatbot that lets users talk to three Scaler/InterviewBit personalitie
 
 ## 🧱 Tech Stack
 
-| Layer    | Choice                              |
-|----------|-------------------------------------|
-| Backend  | Python 3.11 + Flask                 |
+| Layer    | Choice                                                     |
+| -------- | ---------------------------------------------------------- |
+| Backend  | Python 3.11 + Flask                                        |
 | LLM      | OpenAI Chat Completions (`gpt-4o-mini`) — easily swappable |
-| Frontend | Vanilla HTML / CSS / JS (no build step) |
-| Deploy   | Gunicorn-ready via `Procfile`       |
+| Frontend | Vanilla HTML / CSS / JS (no build step)                    |
+| Deploy   | Gunicorn-ready via `Procfile`                              |
 
 ---
 
@@ -59,6 +59,7 @@ python app.py
 This project is configured to deploy out-of-the-box on any platform that respects a `Procfile` (Render, Railway, Fly.io, Heroku-style hosts).
 
 ### Render (recommended — free tier works)
+
 1. Push this repo to GitHub.
 2. On [render.com](https://render.com) → **New + → Web Service** → connect the repo.
 3. Build command: `pip install -r requirements.txt`
@@ -67,27 +68,10 @@ This project is configured to deploy out-of-the-box on any platform that respect
 6. Deploy. You'll get a public URL like `https://your-app.onrender.com`.
 
 ### Railway
+
 1. New Project → Deploy from GitHub.
 2. Add env var `OPENAI_API_KEY`.
 3. Railway auto-detects the `Procfile`.
-
-> **TODO (you):** Once deployed, paste the live URL here:
->
-> 🔗 **Live demo:** _<add your deployed URL>_
-
----
-
-## 📸 Screenshots
-
-> **TODO (you):** Add screenshots of the deployed app here. Suggested:
-> - `docs/screenshot-desktop.png` — full chat view on desktop
-> - `docs/screenshot-mobile.png` — chat on a 375px-wide viewport
-> - `docs/screenshot-switch.png` — persona switching in action
->
-> ```markdown
-> ![Desktop view](docs/screenshot-desktop.png)
-> ![Mobile view](docs/screenshot-mobile.png)
-> ```
 
 ---
 
@@ -116,11 +100,11 @@ project1/
 
 ## 🔌 API Reference
 
-| Method | Path             | Purpose                                                      |
-|--------|------------------|--------------------------------------------------------------|
-| GET    | `/`              | Serves the chat UI.                                          |
-| GET    | `/api/personas`  | Returns persona metadata (name, title, suggestions). System prompts are **never** sent to the client. |
-| POST   | `/api/chat`      | Body: `{ persona: "anshuman" \| "abhimanyu" \| "kshitij", messages: [...] }`. Returns `{ reply: string }`. |
+| Method | Path            | Purpose                                                                                                    |
+| ------ | --------------- | ---------------------------------------------------------------------------------------------------------- |
+| GET    | `/`             | Serves the chat UI.                                                                                        |
+| GET    | `/api/personas` | Returns persona metadata (name, title, suggestions). System prompts are **never** sent to the client.      |
+| POST   | `/api/chat`     | Body: `{ persona: "anshuman" \| "abhimanyu" \| "kshitij", messages: [...] }`. Returns `{ reply: string }`. |
 
 ---
 
@@ -146,10 +130,6 @@ The LLM call is isolated in `call_llm()` inside `app.py`. To switch providers (A
 - [x] Typing indicator + suggestion chips
 - [x] Mobile responsive
 - [x] Error handling on API failure
-- [ ] **TODO:** Public GitHub repo link
-- [ ] **TODO:** Live deployed URL (above)
-- [ ] **TODO:** Screenshots in `docs/`
-- [ ] **TODO:** Reflection in `reflection.md`
 
 ---
 
