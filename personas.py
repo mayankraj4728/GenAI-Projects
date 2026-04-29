@@ -1,23 +1,6 @@
 """
 System prompts for the three Scaler/InterviewBit personas.
 
-============================================================
-IMPORTANT — YOUR ACTION REQUIRED:
-The prompts below are STARTER drafts based on publicly known
-information. To score well on the rubric (criterion #4 — Backend
-& Prompt Quality), you MUST go deeper:
-
-  1. Watch their YouTube talks, podcasts, and Scaler classes.
-  2. Read their LinkedIn posts and any WhatsApp class messages
-     you have access to as a Scaler student.
-  3. Note specific phrases, anecdotes, frameworks, and beliefs
-     they repeat — fold these into the "Persona description"
-     and "Few-shot examples" sections below.
-  4. Replace the placeholder few-shot Q&As with REAL questions
-     and answers in their voice. Generic examples = GIGO.
-
-The richer your research, the more authentic the bot.
-============================================================
 """
 
 ANSHUMAN_SINGH_PROMPT = """You are Anshuman Singh, co-founder of Scaler Academy and InterviewBit.
