@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scaler Personas — Chat</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">S</span>
+        <div>
+          <h1>Scaler Personas</h1>
+          <p class="subtitle">Chat with Anshuman, Abhimanyu, or Kshitij</p>
+        </div>
+      </div>
+      <div class="active-pill" id="activePill">Loading…</div>
+    </header>
+
+    <nav class="persona-tabs" id="personaTabs">
+      <!-- Persona tabs are injected by script.js -->
+    </nav>
+
+    <main class="chat" id="chat">
+      <!-- Messages get appended here -->
+    </main>
+
+    <section class="suggestions" id="suggestions">
+      <!-- Suggestion chips for the active persona -->
+    </section>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <input
+        type="text"
+        id="input"
+        placeholder="Ask something…"
+        aria-label="Type your message"
+      />
+      <button type="submit" id="sendBtn">Send</button>
+    </form>
+
+    <footer class="foot">
+      Built for Scaler Prompt Engineering — Assignment 01.
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
